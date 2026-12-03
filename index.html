@@ -9,16 +9,21 @@
 body{margin:0;font-family:Georgia,serif;background:#f7f3ec;color:#2b2b2b;text-align:center}
 h1{color:#8b1e1e;font-size:3rem;margin:3rem 1rem 2rem}
 main{max-width:760px;margin:0 auto;padding:0 1rem 2rem}
-.video{margin:0 0 2.5rem}
+.video{margin:0 auto 2.5rem}
 .video h2{color:#1f5130;margin:0 0 .75rem}
 .frame{position:relative;padding-top:56.25%;border-radius:8px;overflow:hidden;background:#000}
+.frame.short{padding-top:177.78%}
+.video.short{max-width:360px}
 .frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 </style>
 </head>
 <body>
 <h1>Edwards 2026</h1>
 <main>
-<!-- To add a video: copy this block, remove the comment markers, and replace VIDEO_ID with the YouTube video ID.
+<section class="video short">
+<div class="frame short"><iframe src="https://www.youtube-nocookie.com/embed/yR8PvB9lan8" title="Piano video" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+</section>
+<!-- To add a video: copy a section block. For a YouTube Short use class="video short" and class="frame short"; for a regular video drop "short". Replace the ID after /embed/.
 <section class="video">
 <h2>Name plays Song</h2>
 <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Piano video" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
